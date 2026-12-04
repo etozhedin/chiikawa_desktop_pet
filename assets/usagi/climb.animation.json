@@ -1,0 +1,12 @@
+{
+  "animations": {
+    "Climb": {
+      "sheet": "usagi_climb.png",
+      "frameCount": 6,
+      "frameDuration": 0.11,
+      "loop": true,
+      "climbCycleDistance": 36,
+      "climbGripX": 94
+    }
+  }
+}

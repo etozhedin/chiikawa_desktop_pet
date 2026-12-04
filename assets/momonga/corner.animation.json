@@ -1,0 +1,38 @@
+﻿{
+    "animations":  {
+                       "HangOnLedge":  {
+                                           "sheet":  "climb.clip.png",
+                                           "startFrame":  0,
+                                           "frameCount":  1,
+                                           "frameDuration":  0.1,
+                                           "loop":  true,
+                                           "contactAnchors":  [
+                                                                  {
+                                                                      "x":  98.389,
+                                                                      "y":  59.022
+                                                                  }
+                                                              ]
+                                       },
+                       "PullUp":  {
+                                      "sheet":  "climb.clip.png",
+                                      "startFrame":  1,
+                                      "frameCount":  3,
+                                      "frameDuration":  0.2,
+                                      "loop":  false,
+                                      "contactAnchors":  [
+                                                             {
+                                                                 "x":  73.973,
+                                                                 "y":  75.465
+                                                             },
+                                                             {
+                                                                 "x":  68.487,
+                                                                 "y":  105.982
+                                                             },
+                                                             {
+                                                                 "x":  19.200000000000003,
+                                                                 "y":  120
+                                                             }
+                                                         ]
+                                  }
+                   }
+}

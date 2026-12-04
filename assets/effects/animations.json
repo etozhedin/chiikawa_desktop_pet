@@ -1,0 +1,12 @@
+{
+  "sheet": "dizzy-stars.clip.png",
+  "frameWidth": 72,
+  "frameHeight": 32,
+  "anchorX": 36,
+  "anchorY": 30,
+  "displayHeight": 32,
+  "animations": {
+    "DizzyStars": { "frameCount": 16, "frameDuration": 0.08333333333333333, "loop": true },
+    "SleepZzz": { "sheet": "sleep-zzz.clip.png", "frameCount": 24, "frameDuration": 0.08333333333333333, "loop": true }
+  }
+}

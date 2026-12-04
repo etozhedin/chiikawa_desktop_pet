@@ -1,0 +1,20 @@
+{
+  "animations": {
+    "ClimbUp": {
+      "sheet": "climb-v2.clip.png",
+      "frameCount": 4,
+      "frameDuration": 0.13,
+      "loop": true,
+      "climbCycleDistance": 30,
+      "climbGripX": 94
+    },
+    "ClimbDown": {
+      "sheet": "climb-v2.clip.png",
+      "frameCount": 4,
+      "frameDuration": 0.13,
+      "loop": true,
+      "climbCycleDistance": 30,
+      "climbGripX": 94
+    }
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "animations": {
+    "GrabbedAlternate": { "sheet": "grab-alt.clip.png", "frameCount": 6, "frameDuration": 0.075, "loop": true }
+  }
+}

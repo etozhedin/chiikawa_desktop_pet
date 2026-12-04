@@ -1,0 +1,8 @@
+{
+  "id": "usagi",
+  "name": "Usagi",
+  "movement": { "walkSpeed": 110, "runSpeed": 160, "jumpStrength": 490, "climbSpeed": 55 },
+  "behavior": { "activity": 1, "curiosity": 1, "social": 1 },
+  "wallCollision": { "dizzyAfterBonk": true, "tumbleEndHoldSeconds": 0.2 },
+  "mouseAvoidance": { "baseFleeProbability": 0.26, "fleeDurationMin": 1, "fleeDurationMax": 2.4, "cooldownSeconds": 12 }
+}

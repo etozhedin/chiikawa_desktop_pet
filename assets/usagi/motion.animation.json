@@ -1,0 +1,7 @@
+{
+  "animations": {
+    "WindowDrop": { "sheet": "window-drop.clip.png", "frameCount": 4, "frameDuration": 0.1, "loop": false },
+    "wall_tumble": { "sheet": "tumble.clip.png", "frameCount": 4, "frameDuration": 0.1, "loop": false },
+    "wall_get_up": { "sheet": "get-up.clip.png", "frameCount": 5, "frameDuration": 0.1, "loop": false }
+  }
+}

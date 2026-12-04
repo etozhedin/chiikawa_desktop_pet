@@ -1,0 +1,103 @@
+﻿{
+    "animations":  {
+                       "Climb":  {
+                                     "sheet":  "momonga_climb.png",
+                                     "frameCount":  6,
+                                     "frameDuration":  0.1,
+                                     "loop":  true,
+                                     "climbCycleDistance":  30,
+                                     "contactAnchors":  [
+                                                            {
+                                                                "x":  72.268,
+                                                                "y":  60.039
+                                                            },
+                                                            {
+                                                                "x":  73.509,
+                                                                "y":  54.732
+                                                            },
+                                                            {
+                                                                "x":  75.75,
+                                                                "y":  61.623
+                                                            },
+                                                            {
+                                                                "x":  75.956,
+                                                                "y":  64.07
+                                                            },
+                                                            {
+                                                                "x":  77.816,
+                                                                "y":  57.316
+                                                            },
+                                                            {
+                                                                "x":  74.439,
+                                                                "y":  63.14
+                                                            }
+                                                        ]
+                                 },
+                       "ClimbUp":  {
+                                       "sheet":  "momonga_climb.png",
+                                       "frameCount":  6,
+                                       "frameDuration":  0.1,
+                                       "loop":  true,
+                                       "climbCycleDistance":  30,
+                                       "contactAnchors":  [
+                                                              {
+                                                                  "x":  72.268,
+                                                                  "y":  60.039
+                                                              },
+                                                              {
+                                                                  "x":  73.509,
+                                                                  "y":  54.732
+                                                              },
+                                                              {
+                                                                  "x":  75.75,
+                                                                  "y":  61.623
+                                                              },
+                                                              {
+                                                                  "x":  75.956,
+                                                                  "y":  64.07
+                                                              },
+                                                              {
+                                                                  "x":  77.816,
+                                                                  "y":  57.316
+                                                              },
+                                                              {
+                                                                  "x":  74.439,
+                                                                  "y":  63.14
+                                                              }
+                                                          ]
+                                   },
+                       "ClimbDown":  {
+                                         "sheet":  "momonga_climb.png",
+                                         "frameCount":  6,
+                                         "frameDuration":  0.1,
+                                         "loop":  true,
+                                         "climbCycleDistance":  30,
+                                         "contactAnchors":  [
+                                                                {
+                                                                    "x":  72.268,
+                                                                    "y":  60.039
+                                                                },
+                                                                {
+                                                                    "x":  73.509,
+                                                                    "y":  54.732
+                                                                },
+                                                                {
+                                                                    "x":  75.75,
+                                                                    "y":  61.623
+                                                                },
+                                                                {
+                                                                    "x":  75.956,
+                                                                    "y":  64.07
+                                                                },
+                                                                {
+                                                                    "x":  77.816,
+                                                                    "y":  57.316
+                                                                },
+                                                                {
+                                                                    "x":  74.439,
+                                                                    "y":  63.14
+                                                                }
+                                                            ]
+                                     }
+                   }
+}

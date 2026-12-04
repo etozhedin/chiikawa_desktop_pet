@@ -1,0 +1,12 @@
+{
+  "id": "momonga",
+  "name": "Momonga",
+  "movement": {
+    "walkSpeed": 65, "runSpeed": 105, "jumpStrength": 440, "jumpChance": 0.12,
+    "repeatJumpChance": 0, "runChance": 0.15, "idleMin": 3, "idleMax": 8,
+    "jumpCooldown": 5, "approachChance": 0.12
+  },
+  "physics": { "glide": true },
+  "wallCollision": { "minimumImpactSpeed": 85, "strongImpactSpeed": 180 },
+  "mouseAvoidance": { "baseFleeProbability": 0.11, "fleeDurationMin": 0.8, "fleeDurationMax": 1.65, "cooldownSeconds": 18, "reactionSeconds": 0.24 }
+}

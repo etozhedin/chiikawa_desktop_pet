@@ -1,0 +1,10 @@
+﻿{
+    "animations":  {
+                       "DizzyAlternate":  {
+                                              "sheet":  "dizzy-alt.clip.png",
+                                              "frameCount":  6,
+                                              "frameDuration":  0.1,
+                                              "loop":  true
+                                          }
+                   }
+}

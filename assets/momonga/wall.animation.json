@@ -1,0 +1,22 @@
+﻿{
+    "animations":  {
+                       "wall_fall":  {
+                                         "sheet":  "wall-fall.clip.png",
+                                         "frameCount":  4,
+                                         "frameDuration":  0.1,
+                                         "loop":  false
+                                     },
+                       "wall_back_land":  {
+                                              "sheet":  "back-land.clip.png",
+                                              "frameCount":  4,
+                                              "frameDuration":  0.1,
+                                              "loop":  false
+                                          },
+                       "wall_get_up":  {
+                                           "sheet":  "get-up.clip.png",
+                                           "frameCount":  5,
+                                           "frameDuration":  0.1,
+                                           "loop":  false
+                                       }
+                   }
+}

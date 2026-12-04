@@ -1,0 +1,103 @@
+﻿{
+    "sheet":  "sprites.png",
+    "frameWidth":  128,
+    "frameHeight":  128,
+    "anchorX":  64,
+    "anchorY":  120,
+    "displayHeight":  110,
+    "fallbacks":  {
+                      "Grabbed":  "Fall"
+                  },
+    "animations":  {
+                       "Idle":  {
+                                    "row":  0,
+                                    "startFrame":  0,
+                                    "frameCount":  4,
+                                    "frameDuration":  0.125,
+                                    "loop":  true,
+                                    "offsetX":  0,
+                                    "offsetY":  0
+                                },
+                       "Walk":  {
+                                    "row":  1,
+                                    "startFrame":  0,
+                                    "frameCount":  8,
+                                    "frameDuration":  0.125,
+                                    "loop":  true,
+                                    "offsetX":  0,
+                                    "offsetY":  0
+                                },
+                       "Run":  {
+                                   "row":  2,
+                                   "startFrame":  0,
+                                   "frameCount":  8,
+                                   "frameDuration":  0.083333333333333329,
+                                   "loop":  true,
+                                   "offsetX":  0,
+                                   "offsetY":  0
+                               },
+                       "Jump":  {
+                                    "row":  3,
+                                    "startFrame":  0,
+                                    "frameCount":  4,
+                                    "frameDuration":  0.1,
+                                    "loop":  false,
+                                    "offsetX":  0,
+                                    "offsetY":  0
+                                },
+                       "Fall":  {
+                                    "row":  4,
+                                    "startFrame":  0,
+                                    "frameCount":  3,
+                                    "frameDuration":  0.125,
+                                    "loop":  true,
+                                    "offsetX":  0,
+                                    "offsetY":  0
+                                },
+                       "Land":  {
+                                    "row":  5,
+                                    "startFrame":  0,
+                                    "frameCount":  3,
+                                    "frameDuration":  0.083333333333333329,
+                                    "loop":  false,
+                                    "offsetX":  0,
+                                    "offsetY":  0
+                                },
+                       "Sit":  {
+                                   "row":  6,
+                                   "startFrame":  0,
+                                   "frameCount":  4,
+                                   "frameDuration":  0.1,
+                                   "loop":  false,
+                                   "offsetX":  0,
+                                   "offsetY":  0
+                               },
+                       "Sleep":  {
+                                     "row":  7,
+                                     "startFrame":  0,
+                                     "frameCount":  4,
+                                     "frameDuration":  0.125,
+                                     "loop":  true,
+                                     "offsetX":  0,
+                                     "offsetY":  0
+                                 },
+                       "React":  {
+                                     "row":  8,
+                                     "startFrame":  0,
+                                     "frameCount":  4,
+                                     "frameDuration":  0.1,
+                                     "loop":  false,
+                                     "offsetX":  0,
+                                     "offsetY":  0
+                                 },
+                       "Dragged":  {
+                                       "row":  9,
+                                       "startFrame":  0,
+                                       "frameCount":  1,
+                                       "frameDuration":  0.1,
+                                       "loop":  false,
+                                       "offsetX":  0,
+                                       "offsetY":  0
+                                   }
+                   }
+}

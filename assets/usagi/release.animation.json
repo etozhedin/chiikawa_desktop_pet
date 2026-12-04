@@ -1,0 +1,5 @@
+{
+  "animations": {
+    "Release": { "sheet": "sprites.png", "row": 8, "frameCount": 4, "frameDuration": 0.1, "loop": false }
+  }
+}

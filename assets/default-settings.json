@@ -1,0 +1,16 @@
+{
+  "performanceMode": "Balanced",
+  "renderFps": 30,
+  "characterScale": 1.0,
+  "usagiScale": 1.0,
+  "momongaScale": 1.0,
+  "showUsagi": true,
+  "showMomonga": true,
+  "showPets": true,
+  "enableInteractions": true,
+  "enableWindowPlatforms": true,
+  "pauseOnFullscreen": true,
+  "startWithWindows": false,
+  "soundEnabled": false,
+  "gravity": 1100
+}

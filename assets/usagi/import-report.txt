@@ -1,0 +1,10 @@
+idle.png: 2172x724, 4 source frames, scale 0.1897
+run.png: 2048x1024, 8 source frames, scale 0.2476
+run.png: 2048x1024, 8 source frames, scale 0.2476
+jump.png: 2172x724, 4 source frames, scale 0.2185
+fall.png: 2172x724, 3 source frames, scale 0.1910
+land.png: 2172x724, 3 source frames, scale 0.1843
+sit.png: 2172x724, 4 source frames, scale 0.1906
+sleep.png: 2172x724, 4 source frames, scale 0.2015
+react.png: 2172x724, 4 source frames, scale 0.1893
+fall.png: 2172x724, 3 source frames, scale 0.1910

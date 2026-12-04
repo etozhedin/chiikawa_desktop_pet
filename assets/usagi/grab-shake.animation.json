@@ -1,0 +1,6 @@
+{
+  "animations": {
+    "GrabbedShake": { "sheet": "grab-shake.clip.png", "frameCount": 6, "frameDuration": 0.075, "loop": true },
+    "GrabbedAlternateShake": { "sheet": "grab-alt-shake.clip.png", "frameCount": 6, "frameDuration": 0.075, "loop": true }
+  }
+}

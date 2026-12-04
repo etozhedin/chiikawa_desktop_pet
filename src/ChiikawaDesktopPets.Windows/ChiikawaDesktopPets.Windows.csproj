@@ -1,0 +1,30 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <AssemblyName>ChiikawaDesktopPets</AssemblyName>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <SelfContained>true</SelfContained>
+    <PublishSingleFile>true</PublishSingleFile>
+    <EnableCompressionInSingleFile>true</EnableCompressionInSingleFile>
+    <IncludeNativeLibrariesForSelfExtract>true</IncludeNativeLibrariesForSelfExtract>
+    <PublishTrimmed>true</PublishTrimmed>
+    <TrimMode>full</TrimMode>
+    <DebugType>embedded</DebugType>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon>../../assets/app.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../ChiikawaDesktopPets.Core/ChiikawaDesktopPets.Core.csproj" />
+    <EmbeddedResource Include="../../assets/**/character.json;../../assets/**/sprites.png;../../assets/**/animations.json;../../assets/**/*.animation.json;../../assets/**/*.clip.png;../../assets/**/grabbed.png;../../assets/default-settings.json;../../assets/app.ico" Exclude="../../assets/**/source/**/*">
+      <LogicalName>Assets/%(RecursiveDir)%(Filename)%(Extension)</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="../../assets/**/*.png" Exclude="../../assets/**/source/**/*;../../assets/usagi/*.png;../../assets/momonga/*.png;../../assets/**/sprites.png;../../assets/**/*.clip.png;../../assets/**/grabbed.png;../../assets/**/*_climb.png;../../assets/**/*_hang.png;../../assets/**/*_pullup.png;../../assets/**/*_dropdown.png;../../assets/**/*_grabbed.png;../../assets/**/*_release.png;../../assets/**/*_dizzy.png;../../assets/**/*_dizzy_recovery.png;../../assets/**/*_wall_bonk.png">
+      <LogicalName>Assets/%(RecursiveDir)%(Filename)%(Extension)</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="../../assets/**/*_climb.png;../../assets/**/*_hang.png;../../assets/**/*_pullup.png;../../assets/**/*_dropdown.png;../../assets/**/*_grabbed.png;../../assets/**/*_release.png;../../assets/**/*_dizzy.png;../../assets/**/*_dizzy_recovery.png;../../assets/**/*_wall_bonk.png" Exclude="../../assets/**/source/**/*">
+      <LogicalName>Assets/%(RecursiveDir)%(Filename)%(Extension)</LogicalName>
+    </EmbeddedResource>
+  </ItemGroup>
+</Project>
